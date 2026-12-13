@@ -1,0 +1,33 @@
+{
+  "name": "com.vitrumexx.tandem",
+  "version": "0.1.0",
+  "displayName": "Tandem",
+  "description": "Claude Code inside the Unity Editor. A dockable chat window, a built-in editor bridge and a coexistence layer that lets you and several agents work on the same project at the same time without overwriting each other.",
+  "unity": "2021.3",
+  "documentationUrl": "https://github.com/Vitrumexx/Tandem#readme",
+  "changelogUrl": "https://github.com/Vitrumexx/Tandem/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/Vitrumexx/Tandem/blob/main/LICENSE",
+  "license": "MIT",
+  "keywords": [
+    "ai",
+    "claude",
+    "agent",
+    "editor",
+    "mcp",
+    "assistant"
+  ],
+  "author": {
+    "name": "Vitrumexx",
+    "url": "https://github.com/Vitrumexx"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vitrumexx/Tandem.git"
+  },
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1",
+    "com.unity.modules.imageconversion": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.uielements": "1.0.0"
+  }
+}
